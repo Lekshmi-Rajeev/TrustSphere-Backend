@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TrustSphere.Application/TrustSphere.Application.csproj" />
+  <Project Path="TrustSphere.Domain/TrustSphere.Domain.csproj" />
+  <Project Path="TrustSphere.Infrastructure/TrustSphere.Infrastructure.csproj" />
+  <Project Path="TrustSphere.WebAPI/TrustSphere.WebAPI.csproj" />
+</Solution>
